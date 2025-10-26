@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+<meta charset="UTF-8" />
+<meta name="description" content="Manup Template" />
+<meta name="keywords" content="Manup, unica, creative, html" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>CTUT|Hệ thống đăng ký xét tuyển</title>
+<link rel="icon" href="img/logo/logo.png" />
+<!-- Google Font -->
+<link
+  href="https://fonts.googleapis.com/css?family=Work+Sans:400,500,600,700,800,900&display=swap"
+  rel="stylesheet"
+/>
+<link
+  href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@1,900&display=swap"
+  rel="stylesheet"
+/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&display=swap"
+  rel="stylesheet"
+/>
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+/>
+</head>
+<body>
+
+
+
+    <div id="crumbs">
+        <h1>Breadcrumbs</h1>
+          <ul>
+              <li><a href="#1"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+              <li><a href="#2"><i class="fa fa-shopping-bag" aria-hidden="true"></i> Shop</a></li>
+              <li><a href="#3"><i class="fa fa-cart-plus" aria-hidden="true"></i> Cart</a></li>
+              <li><a href="#4"><i class="fa fa-credit-card-alt" aria-hidden="true"></i> Checkout</a></li>
+              
+          </ul>
+      </div>
+  <style>
+  </style>
+body {
+    margin: 100px auto;
+    font-family: Helvetica;
+    background: #fff;
+}
+#crumbs {
+    text-align: center;
+}
+#crumbs h1 {
+    padding: 0 0 30px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.01rem;
+    color: #8093a7;
+}
+#crumbs ul {
+    list-style: none;
+    display: inline-table;
+}
+#crumbs ul li {
+    display: inline;
+}
+#crumbs ul li a {
+    display: block;
+    float: left;
+    height: 50px;
+    background: #f3f5fa;
+    text-align: center;
+    padding: 30px 20px 0 60px;
+    position: relative;
+    margin: 0 10px 0 0;
+    font-size: 20px;
+    text-decoration: none;
+    color: #8093a7;
+}
+#crumbs ul li a:after {
+    content: "";
+    border-top: 40px solid transparent;
+    border-bottom: 40px solid transparent;
+    border-left: 40px solid #f3f5fa;
+    position: absolute;
+    right: -40px;
+    top: 0;
+    z-index: 1;
+}
+#crumbs ul li a:before {
+    content: "";
+    border-top: 40px solid transparent;
+    border-bottom: 40px solid transparent;
+    border-left: 40px solid #fff;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+#crumbs ul li:first-child a {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+#crumbs ul li:first-child a:before {
+    display: none;
+}
+#crumbs ul li:last-child a {
+    padding-right: 40px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+#crumbs ul li:last-child a:after {
+    display: none;
+}
+#crumbs ul li a:hover {
+    background: #357dfd;
+    color: #fff;
+}
+#crumbs ul li a:hover:after {
+    border-left-color: #357dfd;
+    color: #fff;
+}
+<script>
+    <!-- JavaScript -->
+    <script>
+    const $ = (selector) => document.querySelector(selector);
+
+const $$ = (selector) => document.querySelectorAll(selector);
+
+const breadcrumb = $('.breadcrumb');
+const breadcrumbSteps = $$('.breadcrumb__step');
+
+[].forEach.call(
+  breadcrumbSteps,
+  (item, index, array) => {
+    item.onclick = () => {
+      for (let i = 0, l = array.length; i < l; i++) {
+        if (index >= i) {
+          array[i].classList.add('breadcrumb__step--active');
+        } else {
+          array[i].classList.remove('breadcrumb__step--active');
+        }
+      }
+    };
+  },
+);
+
+    </script>
+</body>
+</html>
